@@ -5,7 +5,7 @@ import (
 	stdhtml "html"
 	"strings"
 
-	"go.yaml.in/yaml/v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // SplitFrontMatter consumes a leading YAML front-matter block ("---" line to
