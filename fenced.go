@@ -57,7 +57,7 @@ func renderCodeBlock(w io.Writer, source []byte, n ast.Node, entering bool, rc r
 	}
 	_, _ = bw.WriteString(`<div class="codeblock">`)
 	if lexer := lexers.Get(lang); lexer != nil {
-		it, err := chroma.Coalesce(lexer).Tokenise(nil, src)
+		it, err := chroma.Coalesce(lexer).Tokenise(src)
 		if err == nil {
 			err = chromaFormatter.Format(w, chromaStyle, it)
 		}
