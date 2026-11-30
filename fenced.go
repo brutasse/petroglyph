@@ -5,10 +5,10 @@ import (
 	"io"
 	"strings"
 
-	"github.com/alecthomas/chroma/v2"
-	chromahtml "github.com/alecthomas/chroma/v2/formatters/html"
-	"github.com/alecthomas/chroma/v2/lexers"
-	"github.com/alecthomas/chroma/v2/styles"
+	"github.com/alecthomas/chroma/v3"
+	chromahtml "github.com/alecthomas/chroma/v3/formatters/html"
+	"github.com/alecthomas/chroma/v3/lexers"
+	"github.com/alecthomas/chroma/v3/styles"
 	"github.com/yuin/goldmark/v2/ast"
 	"github.com/yuin/goldmark/v2/renderer"
 	htmlrenderer "github.com/yuin/goldmark/v2/renderer/html"
@@ -57,7 +57,7 @@ func renderCodeBlock(w io.Writer, source []byte, n ast.Node, entering bool, rc r
 	}
 	_, _ = bw.WriteString(`<div class="codeblock">`)
 	if lexer := lexers.Get(lang); lexer != nil {
-		it, err := chroma.Coalesce(lexer).Tokenise(nil, src)
+		it, err := chroma.Coalesce(lexer).Tokenise(src)
 		if err == nil {
 			err = chromaFormatter.Format(w, chromaStyle, it)
 		}
