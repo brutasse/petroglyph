@@ -6,7 +6,7 @@ require (
 	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/yuin/goldmark-emoji/v2 v2.0.3
-	github.com/yuin/goldmark/v2 v2.1.16
+	github.com/yuin/goldmark/v2 v2.2.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
