@@ -3,7 +3,7 @@ module github.com/brutasse/petroglyph
 go 1.27.2
 
 require (
-	github.com/alecthomas/chroma/v3 v3.1.0
+	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/yuin/goldmark-emoji/v2 v2.0.3
 	github.com/yuin/goldmark/v2 v2.2.0
