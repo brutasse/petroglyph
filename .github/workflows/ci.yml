@@ -18,7 +18,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           # Empty on push events, where checkout falls back to the pushed ref.
           # On pull_request this takes the head branch instead of the merge ref
@@ -28,7 +28,7 @@ jobs:
           # Pushing from a shallow clone is rejected, and this repo is small.
           fetch-depth: 0
 
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
